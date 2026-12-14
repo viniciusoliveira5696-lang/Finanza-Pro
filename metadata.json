@@ -1,0 +1,5 @@
+{
+  "name": "Finanza AI - Gestão Financeira Familiar",
+  "description": "Um portal completo para gestão de finanças familiares com previsão automática, análise de gastos fixos/variáveis, parcelas de cartão e insights inteligentes usando Gemini AI.",
+  "requestFramePermissions": []
+}
